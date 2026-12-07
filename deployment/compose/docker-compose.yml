@@ -1,7 +1,7 @@
 services:
 
   ros-middleware-bridge:
-    image: ghcr.io/openads-project/ros_middleware_bridge:v1.2.3
+    image: ghcr.io/openads-project/ros_middleware_bridge:v1.2.4
     environment:
       # --- name ------
       NAMESPACE: /
